@@ -23,4 +23,5 @@ override_dh_auto_clean:
 	rm -rf -- Bin/*-Release
 	rm -rf -- ThirdParty/PSCommon/XnLib/Bin/*-Release
 	rm -rf -- ThirdParty/PSCommon/XnLib/Bin/Intermediate
+	rm -rf -- Source/Documentation/doxygen_sqlite3.db
 
