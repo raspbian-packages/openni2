@@ -15,7 +15,7 @@ Build-Depends: debhelper (>= 7.0.50~),
                libjpeg-dev,
                libudev-dev,
                default-jdk
-Standards-Version: 3.9.5
+Standards-Version: 3.9.6
 Homepage: http://www.openni.org
 Vcs-Git: https://alioth.debian.org/anonscm/git/pkg-multimedia/openni2.git
 Vcs-Browser: http://anonscm.debian.org/gitweb/?p=pkg-multimedia/openni2.git
