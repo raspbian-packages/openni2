@@ -1,9 +1,14 @@
 openni2 (2.2.0.33-1) UNRELEASED; urgency=low
 
+  [ Hauke Wintjen ]
   * Merged upstream to 2.2.0.33
   * Refresh patches
 
- -- Hauke Wintjen <hwintjen@rimpl-consulting.de>  Fri, 29 Mar 2013 23:14:11 +010
+  [ Jochen Sprickerhof ]
+  * Bump standards version
+  * Initial release. (Closes: #607160)
+
+ -- Hauke Wintjen <hwintjen@rimpl-consulting.de>  Fri, 29 Mar 2013 23:14:11 +0100
 
 openni2 (2.1.0.4-1ubuntu1~1.gbp2a4158) UNRELEASED; urgency=low
 
@@ -22,5 +27,5 @@ openni2 (2.1.0.4-1ubuntu1~1.gbp2a4158) UNRELEASED; urgency=low
 openni2 (2.1.0.4-1) unstable; urgency=low
 
   * Initial creation of debian package
- -- Hauke Wintjen <hwintjen@rimpl-consulting.de>  Tue, 14 Mar 2013 00:40:17 +0100
 
+ -- Hauke Wintjen <hwintjen@rimpl-consulting.de>  Tue, 14 Mar 2013 00:40:17 +0100
