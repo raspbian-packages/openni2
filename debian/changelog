@@ -1,4 +1,4 @@
-openni2 (2.2.0.33-1) UNRELEASED; urgency=low
+openni2 (2.2.0.33+dfsg-1) UNRELEASED; urgency=low
 
   [ Hauke Wintjen ]
   * Merged upstream to 2.2.0.33
@@ -7,6 +7,9 @@ openni2 (2.2.0.33-1) UNRELEASED; urgency=low
   [ Jochen Sprickerhof ]
   * Bump standards version
   * Initial release. (Closes: #607160)
+  * Add more licenses
+  * Filter non dfsg free files in gbp.conf
+  * Imported Upstream version 2.2.0.33+dfsg
 
  -- Hauke Wintjen <hwintjen@rimpl-consulting.de>  Fri, 29 Mar 2013 23:14:11 +0100
 
