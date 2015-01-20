@@ -11,11 +11,6 @@ Files: Packaging/Linux/install.sh
 Copyright: 2012, PrimeSense Ltd.
 License: GPL-3+
 
-Files: ThirdParty/GL/gl.h
-       ThirdParty/PSCommon/XnLib/ThirdParty/GL/gl.h
-Copyright: <FIXME>
-License: <FIXME>
-
 Files: ThirdParty/GL/glh/*
        ThirdParty/PSCommon/XnLib/ThirdParty/GL/glh/*
 Copyright: 2000, Cass Everitt <cass@r3.nu>
@@ -45,10 +40,6 @@ License: LibJPEG
 Files: ThirdParty/PSCommon/Testing/*
 Copyright: 2003,2005-2009, Google Inc.
 License: Google
-
-Files: ThirdParty/PSCommon/XnLib/Driver/Win32/Bin/psdrv3.inf
-Copyright: <FIXME>
-License: <FIXME>
 
 Files: ThirdParty/PSCommon/XnLib/ThirdParty/libusb-1.0.9-Android/Android.mk
 Copyright: 2012, PrimeSense Ltd.
