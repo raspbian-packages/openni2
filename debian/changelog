@@ -1,4 +1,4 @@
-openni2 (2.2.0.33+dfsg-1) UNRELEASED; urgency=low
+openni2 (2.2.0.33+dfsg-1) unstable; urgency=low
 
   [ Hauke Wintjen ]
   * Merged upstream to 2.2.0.33
@@ -11,7 +11,7 @@ openni2 (2.2.0.33+dfsg-1) UNRELEASED; urgency=low
   * Filter non dfsg free files in gbp.conf
   * Imported Upstream version 2.2.0.33+dfsg
 
- -- Hauke Wintjen <hwintjen@rimpl-consulting.de>  Fri, 29 Mar 2013 23:14:11 +0100
+ -- Hans-Christoph Steiner <hans@eds.org>  Wed, 25 Mar 2015 10:49:04 -0400
 
 openni2 (2.1.0.4-1ubuntu1~1.gbp2a4158) UNRELEASED; urgency=low
 
