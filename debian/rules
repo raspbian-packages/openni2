@@ -1,7 +1,7 @@
 #!/usr/bin/make -f
 
-CFLAGS = -fno-stack-protector -Wno-error=unused-variable
-CXXFLAGS = -fno-stack-protector -Wno-error=unused-variable
+CFLAGS = -fno-stack-protector
+CXXFLAGS = -fno-stack-protector
 
 %:
 	dh $@ --buildsystem=makefile
