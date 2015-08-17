@@ -17,7 +17,7 @@ Build-Depends: debhelper (>= 7.0.50~),
                libudev-dev,
                default-jdk
 Standards-Version: 3.9.6
-Homepage: http://www.openni.org
+Homepage: http://structure.io/openni
 Vcs-Git: git://anonscm.debian.org/pkg-multimedia/openni2.git
 Vcs-Browser: http://anonscm.debian.org/gitweb/?p=pkg-multimedia/openni2.git
 
