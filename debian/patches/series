@@ -9,3 +9,4 @@
 0008-Add-unused-attribute-to-fix-compilation-with-gcc-4.8.patch
 0009-Add-ARMhf-support.patch
 0011-Mark-variables-unused.patch
+0012-generic-linux.patch
