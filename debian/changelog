@@ -1,3 +1,10 @@
+openni2 (2.2.0.33+dfsg-5) unstable; urgency=medium
+
+  * Add 0012-generic-linux.patch.
+    Thanks to Riku Voipio (Closes: #801123)
+
+ -- Jochen Sprickerhof <debian@jochen.sprickerhof.de>  Fri, 09 Oct 2015 22:34:31 +0200
+
 openni2 (2.2.0.33+dfsg-4) unstable; urgency=medium
 
   * Add myself to Uploaders
