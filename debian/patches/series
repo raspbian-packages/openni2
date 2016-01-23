@@ -10,3 +10,4 @@
 0009-Add-ARMhf-support.patch
 0011-Mark-variables-unused.patch
 0012-generic-linux.patch
+0013-Fix-GCC6-compilation.patch
