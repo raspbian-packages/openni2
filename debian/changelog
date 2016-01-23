@@ -1,3 +1,9 @@
+openni2 (2.2.0.33+dfsg-6) unstable; urgency=medium
+
+  * Add gcc6 patch (Closes: #812056)
+
+ -- Jochen Sprickerhof <debian@jochen.sprickerhof.de>  Sat, 23 Jan 2016 16:56:31 +0100
+
 openni2 (2.2.0.33+dfsg-5) unstable; urgency=medium
 
   * Add 0012-generic-linux.patch.
