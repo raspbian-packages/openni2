@@ -18,11 +18,10 @@ Build-Depends: debhelper (>= 7.0.50~),
                default-jdk
 Standards-Version: 3.9.6
 Homepage: http://structure.io/openni
-Vcs-Git: git://anonscm.debian.org/pkg-multimedia/openni2.git
-Vcs-Browser: http://anonscm.debian.org/gitweb/?p=pkg-multimedia/openni2.git
+Vcs-Git: https://anonscm.debian.org/cgit/pkg-multimedia/openni2.git
+Vcs-Browser: https://anonscm.debian.org/cgit/pkg-multimedia/openni2.git
 
 Package: libopenni2-0
-Section: libs
 Architecture: any
 Depends: ${shlibs:Depends},
          ${misc:Depends}
