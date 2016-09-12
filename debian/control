@@ -5,7 +5,7 @@ Maintainer: Debian Multimedia Maintainers <pkg-multimedia-maintainers@lists.alio
 Uploaders: Hans-Christoph Steiner <hans@eds.org>,
            Cosimo Alfarano <kalfa@debian.org>,
            Nobuhiro Iwamatsu <iwamatsu@debian.org>,
-           Jochen Sprickerhof <debian@jochen.sprickerhof.de>
+           Jochen Sprickerhof <jspricke@debian.org>
 Build-Depends: debhelper (>= 7.0.50~),
                debsums (>= 2.0.0),
                freeglut3-dev,
