@@ -2,8 +2,7 @@ Source: openni2
 Priority: optional
 Section: libs
 Maintainer: Debian Multimedia Maintainers <pkg-multimedia-maintainers@lists.alioth.debian.org>
-Uploaders: Hans-Christoph Steiner <hans@eds.org>,
-           Cosimo Alfarano <kalfa@debian.org>,
+Uploaders: Cosimo Alfarano <kalfa@debian.org>,
            Nobuhiro Iwamatsu <iwamatsu@debian.org>,
            Jochen Sprickerhof <jspricke@debian.org>
 Build-Depends: debhelper (>= 7.0.50~),
