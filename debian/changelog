@@ -1,3 +1,11 @@
+openni2 (2.2.0.33+dfsg-10) unstable; urgency=medium
+
+  * Add patch for arm.
+    Thanks to Adrian Bunk (Closes: #874220)
+  * Remove flags, not needed anymore
+
+ -- Jochen Sprickerhof <jspricke@debian.org>  Sat, 09 Sep 2017 16:17:46 +0200
+
 openni2 (2.2.0.33+dfsg-9) unstable; urgency=medium
 
   * Add patch for GCC7 (Closes: #871157)
