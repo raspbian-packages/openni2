@@ -16,7 +16,7 @@ Build-Depends: debhelper (>= 10),
                default-jdk
 Standards-Version: 4.0.0
 Rules-Requires-Root: no
-Homepage: http://structure.io/openni
+Homepage: https://structure.io/openni
 Vcs-Git: https://salsa.debian.org/multimedia-team/openni2.git
 Vcs-Browser: https://salsa.debian.org/multimedia-team/openni2
 
