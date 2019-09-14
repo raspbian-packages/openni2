@@ -1,3 +1,18 @@
+openni2 (2.2.0.33+dfsg-12) unstable; urgency=medium
+
+  [ Ondřej Nový ]
+  * Use debhelper-compat instead of debian/compat
+
+  [ Jochen Sprickerhof ]
+  * Port to Python 3 (Closes: #937206)
+  * Bump policy version (no changes)
+  * Bump debhelper version
+  * Drop unused build dependency
+  * Add multiarch stuff
+  * add Salsa CI
+
+ -- Jochen Sprickerhof <jspricke@debian.org>  Sat, 14 Sep 2019 10:36:50 +0200
+
 openni2 (2.2.0.33+dfsg-11) unstable; urgency=medium
 
   [ Ondřej Nový ]
