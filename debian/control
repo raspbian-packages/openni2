@@ -64,6 +64,7 @@ Description: headers for OpenNI 'Natural Interaction' frameworks
 Package: openni2-doc
 Section: doc
 Architecture: all
+Multi-Arch: foreign
 Depends: ${misc:Depends}
 Description: developer documentation for OpenNI frameworks
  OpenNI is a framework for getting data to support 'Natural Interaction',
