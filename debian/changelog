@@ -131,7 +131,6 @@ openni2 (2.1.0.4-1ubuntu1~1.gbp2a4158) UNRELEASED; urgency=low
   * Some more ignores
   * Some ignores
   * Refresh patches
-  * Refresh patches
   * more refresh
 
  -- Hauke Wintjen <hwintjen@rimpl-consulting.de>  Fri, 29 Mar 2013 23:14:11 +0100
