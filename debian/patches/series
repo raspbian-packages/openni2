@@ -15,3 +15,4 @@
 0015-Initialize-variable-for-gcc7.patch
 0016-Use-the-generic-platform-for-armel-armhf-NEON-is-not.patch
 0017-Port-to-Python-3.patch
+0018-Don-t-allocate-m_errorBuffer-on-TLS.patch
