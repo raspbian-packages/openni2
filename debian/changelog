@@ -1,3 +1,14 @@
+openni2 (2.2.0.33+dfsg-13) unstable; urgency=medium
+
+  [ Ondřej Nový ]
+  * Bump Standards-Version to 4.4.1
+  * d/changelog: Deduplicate entries
+
+  [ Jochen Sprickerhof ]
+  * Add patch to reduce TLS consumption (Closes: #945878)
+
+ -- Jochen Sprickerhof <jspricke@debian.org>  Mon, 02 Dec 2019 19:53:45 +0100
+
 openni2 (2.2.0.33+dfsg-12) unstable; urgency=medium
 
   [ Ondřej Nový ]
