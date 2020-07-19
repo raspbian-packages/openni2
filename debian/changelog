@@ -1,3 +1,9 @@
+openni2 (2.2.0.33+dfsg-14) UNRELEASED; urgency=low
+
+  * debian/copyright: use spaces rather than tabs to start continuation lines.
+
+ -- Debian Janitor <janitor@jelmer.uk>  Sun, 19 Jul 2020 21:35:16 -0000
+
 openni2 (2.2.0.33+dfsg-13) unstable; urgency=medium
 
   [ Ondřej Nový ]
