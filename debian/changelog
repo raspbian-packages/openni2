@@ -2,6 +2,7 @@ openni2 (2.2.0.33+dfsg-14) UNRELEASED; urgency=low
 
   * debian/copyright: use spaces rather than tabs to start continuation lines.
   * Move source package lintian overrides to debian/source.
+  * Set upstream metadata fields: Bug-Database, Bug-Submit.
 
  -- Debian Janitor <janitor@jelmer.uk>  Sun, 19 Jul 2020 21:35:16 -0000
 
