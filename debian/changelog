@@ -4,6 +4,7 @@ openni2 (2.2.0.33+dfsg-14) UNRELEASED; urgency=low
   * Move source package lintian overrides to debian/source.
   * Set upstream metadata fields: Bug-Database, Bug-Submit.
   * Fix day-of-week for changelog entry 2.1.0.4-1.
+  * Update standards version to 4.5.0, no changes needed.
 
  -- Debian Janitor <janitor@jelmer.uk>  Sun, 19 Jul 2020 21:35:16 -0000
 
