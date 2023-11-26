@@ -5,7 +5,7 @@ Maintainer: Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>
 Uploaders: Nobuhiro Iwamatsu <iwamatsu@debian.org>,
            Jochen Sprickerhof <jspricke@debian.org>
 Build-Depends: debhelper-compat (= 13),
-               freeglut3-dev,
+               libglut-dev,
                libusb-1.0-0-dev,
                python3,
                doxygen,
