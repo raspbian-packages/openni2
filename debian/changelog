@@ -1,3 +1,9 @@
+openni2 (2.2.0.33+dfsg-17) unstable; urgency=medium
+
+  * upload to unstable
+
+ -- Jochen Sprickerhof <jspricke@debian.org>  Thu, 30 Nov 2023 07:00:56 +0100
+
 openni2 (2.2.0.33+dfsg-16) experimental; urgency=medium
 
   [ Jochen Sprickerhof ]
