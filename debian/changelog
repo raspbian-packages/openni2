@@ -1,3 +1,9 @@
+openni2 (2.2.0.33+dfsg-18) unstable; urgency=medium
+
+  * Remove old dh_installudev usrmerge workaround
+
+ -- Jochen Sprickerhof <jspricke@debian.org>  Sun, 07 Jan 2024 12:01:43 +0100
+
 openni2 (2.2.0.33+dfsg-17) unstable; urgency=medium
 
   * upload to unstable
