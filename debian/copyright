@@ -25,10 +25,6 @@ Files: ThirdParty/PSCommon/Testing/*
 Copyright: 2003,2005-2009, Google Inc.
 License: Google
 
-Files: ThirdParty/PSCommon/XnLib/ThirdParty/libusb-1.0.9-Android/Android.mk
-Copyright: 2012, PrimeSense Ltd.
-License: APACHE-2.0
-
 Files: ThirdParty/PSCommon/XnLib/ThirdParty/libusb-1.0.9-Android/*
 Copyright: Copyright (C) 2007-2009 Daniel Drake <dsd@gentoo.org>
            Copyright (c) 2001 Johannes Erdfelt <johannes@erdfelt.com>
@@ -56,12 +52,12 @@ License: APACHE-2.0
     .
     You should have received a copy of the Apache License
     along with OpenNI. If not, see:
-        http://www.apache.org/licenses/LICENSE-2.0  
+        http://www.apache.org/licenses/LICENSE-2.0
     .
     This software is based in part on the work of the Independent JPEG Group.
     .
-    Your use of the library may involve use of the Microsoft Kinect for Windows Software Development Kit, 
-    which is currently subject to the following license: 
+    Your use of the library may involve use of the Microsoft Kinect for Windows Software Development Kit,
+    which is currently subject to the following license:
         http://www.microsoft.com/en-us/kinectforwindows/develop/sdk-eula.aspx
 
 License: GPL-3+
