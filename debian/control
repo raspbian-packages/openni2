@@ -12,7 +12,7 @@ Build-Depends: debhelper-compat (= 13),
                graphviz,
                libjpeg-dev,
                libudev-dev,
-               default-jdk
+               default-jdk:native,
 Standards-Version: 4.6.2
 Rules-Requires-Root: no
 Homepage: https://structure.io/openni
