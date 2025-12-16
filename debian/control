@@ -13,7 +13,6 @@ Build-Depends: debhelper-compat (= 13),
                libudev-dev,
                default-jdk:native,
 Standards-Version: 4.6.2
-Rules-Requires-Root: no
 Homepage: https://structure.io/openni
 Vcs-Git: https://salsa.debian.org/multimedia-team/openni2.git
 Vcs-Browser: https://salsa.debian.org/multimedia-team/openni2
