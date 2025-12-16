@@ -1,3 +1,18 @@
+openni2 (2.2.0.33+dfsg-19) unstable; urgency=medium
+
+  [ Helmut Grohne ]
+  * Fix FTCBFS: Build-Depend on the native jdk (Closes: #1123016)
+
+  [ Jochen Sprickerhof ]
+  * Drop optional priority
+  * Drop R³
+  * Bump policy version (no changes)
+  * Drop superfluous file pattern
+  * Switch d/watch to v5
+  * Drop old debian/source files
+
+ -- Jochen Sprickerhof <jspricke@debian.org>  Tue, 16 Dec 2025 10:06:51 +0100
+
 openni2 (2.2.0.33+dfsg-18) unstable; urgency=medium
 
   * Remove old dh_installudev usrmerge workaround
